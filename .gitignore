@@ -1,0 +1,29 @@
+# Xcode
+build/
+*.pbxuser
+*. xcworkspace/xcuserdata
+xcuserdata/
+*. xcworkspace
+*. xcodeproj/xcuserdata/
+
+# Swift Package Manager
+.build/
+*. resolved
+. swiftpm/
+
+# CocoaPods
+Pods/
+Podfile.lock
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+
+# Logs
+*.log
+
+# Environment
+.env
+. env.local

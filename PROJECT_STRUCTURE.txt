@@ -1,0 +1,48 @@
+NebulaSchool/
+├── 📄 .gitignore                    ← Ignorare file di build
+├── 📄 . github/
+│   ├── workflows/
+│   │   └── ci.yml                   ← GitHub Actions CI/CD
+│   └── ISSUE_TEMPLATE/
+│       └── bug_report.yml
+├── 📄 .swiftformat                  ← Configurazione code formatting
+├── 📄 Package.swift                 ← Swift Package Manager
+├── 📄 Makefile                      ← Comandi Make
+├── 📄 install.sh                    ← Script installazione
+├── 📄 SETUP_COMPLETE.sh             ← Setup automatico
+├── 📄 README.md                     ← Documentazione principale
+├── 📄 QUICK_START.md                ← Guida veloce
+├── 📄 CONTRIBUTING.md               ← Guida contribuzione
+├── 📄 LICENSE                       ← MIT License
+│
+├── 📁 Sources/NebulaSchool/
+│   ├── NebulaSchoolApp.swift        ← Entry point
+│   ├── ContentView.swift            ← Vista principale
+│   ├── Models. swift                 ← Strutture dati
+│   ├── Views/
+│   │   ├── HeaderView.swift
+│   │   ├── OggiSectionView.swift
+│   │   ├── VotiSectionView.swift
+│   │   ├── ScadenzeSectionView.swift
+│   │   ├── AddLessonModalView.swift
+│   │   ├── AddGradeModalView.swift
+│   │   ├── AddDeadlineModalView.swift
+│   │   ├── ThemeSelectorView.swift
+│   │   └── NotificationToastView.swift
+│   └── Managers/
+│       ├── StateManager.swift
+│       ├── ThemeManager.swift
+│       ├── LessonsManager.swift
+│       ├── GradesManager.swift
+│       ├── DeadlinesManager. swift
+│       └── NotificationManager.swift
+│
+├── 📁 Tests/NebulaSchoolTests/
+│   ├── StateManagerTests.swift
+│   ├── ThemeManagerTests.swift
+│   └── ManagersTests.swift
+│
+└── 📁 Assets/
+    ├── Colors. xcassets
+    ├── Images.xcassets
+    └── Fonts/
